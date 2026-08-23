@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.Compass" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Main colors are handled in Compose CompassTheme -->
+    </style>
+</resources>
